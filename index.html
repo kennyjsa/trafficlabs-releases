@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrafficLabs · Radar, Detector Test e Laser num programa só</title>
+<meta name="description" content="TrafficLabs é o aplicativo desktop que reúne Radar, Detector Test e Laser para instalar, configurar, calibrar e testar equipamentos de detecção de tráfego. Roda em Ubuntu 16.04 e funciona sem internet.">
+<meta name="theme-color" content="#F4F6F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#22272E" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="TrafficLabs, início da página">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l6.4-6.4"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="15.8" cy="8.6" r="1.2" fill="currentColor" stroke="none"/></svg>
+      TrafficLabs
+    </a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#modulos">Módulos</a></li>
+        <li><a href="#estado">Estado das telas</a></li>
+        <li><a href="#requisitos">Requisitos</a></li>
+        <li class="keep"><a href="#instalar">Instalar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <div class="hero wrap">
+    <h1>Radar, Detector Test e Laser num programa só.</h1>
+    <p class="lead">O TrafficLabs é o aplicativo desktop para instalar, configurar, calibrar, monitorar, testar e diagnosticar equipamentos de detecção de tráfego. Ele substitui três ferramentas separadas, roda em Linux e funciona sem internet.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest/download/TrafficLabs.AppImage">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>
+        Baixar para Linux
+      </a>
+      <a class="btn" href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest/download/TrafficLabs-win-Setup.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>
+        Baixar para Windows
+      </a>
+      <span class="note" id="versao">Sempre a versão mais recente.</span>
+    </div>
+
+    <figure>
+      <a class="shot" href="img/radar-conectado.png">
+        <picture>
+          <source srcset="img/radar-conectado-escuro.png" media="(prefers-color-scheme: dark)">
+          <img src="img/radar-conectado.png" width="1120" height="720" alt="Tela do Radar conectado: parâmetros de instalação e de faixas à esquerda e, à direita, o gráfico da via com dois veículos e a linha de captura.">
+        </picture>
+      </a>
+      <figcaption>Radar conectado a um simulador: parâmetros da via de um lado, alvos ao vivo do outro.</figcaption>
+    </figure>
+  </div>
+
+  <section id="modulos" class="wrap" aria-labelledby="h-modulos">
+    <h2 id="h-modulos">O que cada módulo faz</h2>
+    <p>O caminho é o mesmo nos três: conectar, operar, ler e gravar. A ligação com o equipamento é por TCP ou porta serial.</p>
+
+    <article class="module">
+      <div class="module-text">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l6.4-6.4"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="15.8" cy="8.6" r="1.2" fill="currentColor" stroke="none"/></svg>
+          Radar
+        </h3>
+        <p class="from">Substitui o TMLDS 1.2.1 e o AcquistionData_Tools.</p>
+        <p>Configura o radar de tráfego e mostra, ao vivo, o que ele está enxergando na via.</p>
+        <ul class="facts">
+          <li>Conexão por TCP ou serial, com leitura de todos os parâmetros de uma vez.</li>
+          <li>Parâmetros em quatro abas: Conexão, Instalação &amp; Via, Algoritmo e Limites &amp; Snapshot.</li>
+          <li>Largura e sentido de cada faixa, lado a lado, para até seis faixas.</li>
+          <li>Gráfico da via em metros, com a abertura do feixe, a linha de captura e cada veículo com a sua velocidade.</li>
+        </ul>
+      </div>
+      <a class="shot" href="img/radar-conectado-limites.png">
+        <picture>
+          <source srcset="img/radar-conectado-limites-escuro.png" media="(prefers-color-scheme: dark)">
+          <img src="img/radar-conectado-limites.png" width="1120" height="720" loading="lazy" alt="Tela do Radar com a aba Limites &amp; Snapshot aberta e o gráfico de via e alvos.">
+        </picture>
+      </a>
+    </article>
+
+    <article class="module flip">
+      <div class="module-text">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11l1.8-3.5h7.4L15.5 11v3h-12z"/><circle cx="6.5" cy="14.6" r="1.2" fill="currentColor" stroke="none"/><circle cx="12.5" cy="14.6" r="1.2" fill="currentColor" stroke="none"/><rect x="3" y="17.5" width="18" height="3.5" rx="1.75"/></svg>
+          Detector Test
+        </h3>
+        <p class="from">Substitui o Teste Integrado 4.2.3.</p>
+        <p>Banco de testes de detectores: liga detectora, Doppler e câmera e mostra cada passagem de veículo.</p>
+        <ul class="facts">
+          <li>Três ligações independentes: detectora, Doppler e câmera. Cada painel recolhe ao conectar e mostra o endereço.</li>
+          <li>Foto da passagem, tirada pela câmera ou a pedido.</li>
+          <li>Dados da passagem: velocidade, tamanho, direção, classificação e ocupação dos laços.</li>
+          <li>Histograma da passagem e janelas de configuração de câmera e de Doppler.</li>
+        </ul>
+      </div>
+      <a class="shot" href="img/detector-conectado.png">
+        <picture>
+          <source srcset="img/detector-conectado-escuro.png" media="(prefers-color-scheme: dark)">
+          <img src="img/detector-conectado.png" width="1120" height="720" loading="lazy" alt="Tela do Detector Test com detectora, Doppler e câmera conectados, área da imagem capturada e dados da passagem.">
+        </picture>
+      </a>
+    </article>
+
+    <article class="module">
+      <div class="module-text">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="5" height="6" rx="1.5"/><path d="M8 12h11"/><path d="M20.5 7v10"/><circle cx="19" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+          Laser
+        </h3>
+        <p class="from">Substitui o DTFConfiguradorLaser 4.0.</p>
+        <p>Configura o sensor a laser e a câmera que trabalha com ele, e acompanha a medição.</p>
+        <ul class="facts">
+          <li>Distância e velocidade ao vivo, em destaque.</li>
+          <li>Configuração do laser: altura, início, fim e ponto de captura, com Ler e Gravar.</li>
+          <li>Envio de comandos e de ações prontas, com a conversa com o laser registrada no log da tela.</li>
+          <li>Foto da passagem quando a câmera está conectada.</li>
+        </ul>
+      </div>
+      <a class="shot" href="img/laser-conectado.png">
+        <picture>
+          <source srcset="img/laser-conectado-escuro.png" media="(prefers-color-scheme: dark)">
+          <img src="img/laser-conectado.png" width="1120" height="720" loading="lazy" alt="Tela do Laser com laser e câmera conectados, formulário de configuração, mostradores de distância e velocidade e log.">
+        </picture>
+      </a>
+    </article>
+
+    <article class="module plain">
+      <div class="module-text">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3" width="17" height="18" rx="2"/><path d="M7.5 8h9M7.5 12h9M7.5 16h5.5"/></svg>
+          Logs &amp; Diagnóstico
+        </h3>
+        <p>Vale para os três módulos. É por aqui que um problema de campo chega até quem vai investigar.</p>
+        <ul class="facts">
+          <li>Abre a pasta de logs: <code>trafficlabs-*.log</code> guarda tudo e <code>alerts-*.log</code> só avisos e erros.</li>
+          <li>Gera o pacote de diagnóstico, um arquivo <code>trafficlabs-diagnostics-*.zip</code> pronto para enviar.</li>
+          <li>Mostra a versão do programa e do sistema.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="estado" class="wrap" aria-labelledby="h-estado">
+    <h2 id="h-estado">Estado das telas</h2>
+    <p>O menu do programa mostra só o que está pronto. As telas abaixo marcadas como “em construção” ainda não aparecem nele.</p>
+    <div class="table-scroll">
+      <table class="status-table">
+        <thead>
+          <tr><th scope="col">Tela</th><th scope="col">Estado</th><th scope="col">Observação</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Radar</th><td><span class="state">No menu</span></td><td>Conexão, parâmetros e alvos ao vivo.</td></tr>
+          <tr><th scope="row">Detector Test</th><td><span class="state">No menu</span></td><td>Detectora, Doppler e câmera.</td></tr>
+          <tr><th scope="row">Laser</th><td><span class="state">No menu</span></td><td>Medição, configuração e comandos.</td></tr>
+          <tr><th scope="row">Logs &amp; Diagnóstico</th><td><span class="state">No menu</span></td><td>Pasta de logs e pacote de diagnóstico.</td></tr>
+          <tr><th scope="row">Estatísticas</th><td><span class="state pending">Em construção</span></td><td>Fora do menu até ficar pronta.</td></tr>
+          <tr><th scope="row">Firmware</th><td><span class="state pending">Em construção</span></td><td>Fora do menu até ficar pronta.</td></tr>
+          <tr><th scope="row">Configurações</th><td><span class="state pending">Em construção</span></td><td>Fora do menu até ficar pronta.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="requisitos" class="wrap" aria-labelledby="h-requisitos">
+    <h2 id="h-requisitos">Requisitos e limites</h2>
+    <p>Na dúvida entre o conforto da bancada e a restrição do campo, vale a do campo.</p>
+    <dl class="specs">
+      <div>
+        <dt>Linux a partir do Ubuntu 16.04</dt>
+        <dd>Linux é o alvo principal, distribuído como AppImage. Há também instalador para Windows.</dd>
+      </div>
+      <div>
+        <dt>Funciona sem internet</dt>
+        <dd>Nada depende de nuvem para operar. A rede só é usada para procurar versão nova.</dd>
+      </div>
+      <div>
+        <dt>Nada a instalar na máquina de campo</dt>
+        <dd>O programa vai num arquivo só, sem dependência a instalar antes.</dd>
+      </div>
+      <div>
+        <dt>Ligação por TCP e porta serial</dt>
+        <dd>As mesmas formas de ligação das ferramentas anteriores.</dd>
+      </div>
+      <div>
+        <dt>Tudo gravado na pasta do usuário</dt>
+        <dd>Logs, fotos e arquivos de configuração ficam na máquina de quem opera.</dd>
+      </div>
+      <div>
+        <dt>Simuladores para bancada</dt>
+        <dd>Radar, laser, Doppler, detector e câmera têm simulador, para testar sem o equipamento.</dd>
+      </div>
+      <div>
+        <dt>Fora do escopo</dt>
+        <dd>Servidor central, autuação e reconhecimento de placa.</dd>
+      </div>
+      <div>
+        <dt>Paridade com as ferramentas anteriores</dt>
+        <dd>O objetivo é cobrir o que as três faziam. Defeito comprovado nelas é corrigido, não copiado.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="instalar" class="wrap" aria-labelledby="h-instalar">
+    <h2 id="h-instalar">Instalar e atualizar</h2>
+    <p>Os arquivos ficam no <a href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest">repositório público de versões</a>. Os botões abaixo sempre baixam a mais recente.</p>
+
+    <div class="install">
+      <div>
+        <h3>Linux</h3>
+        <p class="file"><span class="mono">TrafficLabs.AppImage</span></p>
+        <ol class="steps">
+          <li>Baixe o arquivo.</li>
+          <li>Dê permissão de execução:
+            <pre><code>chmod +x TrafficLabs.AppImage</code></pre>
+          </li>
+          <li>Abra:
+            <pre><code>./TrafficLabs.AppImage</code></pre>
+          </li>
+        </ol>
+        <a class="btn primary" href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest/download/TrafficLabs.AppImage">Baixar para Linux</a>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <p class="file"><span class="mono">TrafficLabs-win-Setup.exe</span></p>
+        <ol class="steps">
+          <li>Baixe o instalador.</li>
+          <li>Execute e siga até o fim.</li>
+        </ol>
+        <p class="alt">Sem instalar: use a <a href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest/download/TrafficLabs-win-Portable.zip">versão portátil (.zip)</a>.</p>
+        <a class="btn" href="https://github.com/kennyjsa/trafficlabs-releases/releases/latest/download/TrafficLabs-win-Setup.exe">Baixar para Windows</a>
+      </div>
+    </div>
+
+    <div class="notice">
+      <h3>Como a atualização funciona</h3>
+      <p>Ao abrir, o programa procura uma versão nova. Se houver, ele pergunta se você quer atualizar agora ou depois; nada é baixado nem reiniciado sem essa escolha.</p>
+      <p>Sem internet, a busca desiste em 15 segundos e o programa segue normalmente. Dá para repetir a qualquer momento em <strong>Verificar atualizações</strong>, no rodapé da janela.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>TrafficLabs</span>
+    <span>As capturas desta página foram feitas com simuladores.</span>
+  </div>
+</footer>
+
+<dialog id="zoom" aria-label="Captura ampliada">
+  <form method="dialog">
+    <button class="btn small" type="submit">Fechar</button>
+  </form>
+  <div class="zoom-scroll"></div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
